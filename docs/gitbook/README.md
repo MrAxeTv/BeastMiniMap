@@ -1,6 +1,6 @@
 # BeastMiniMap Wiki
 
-![BeastMiniMap logo with a map and compass](assets/images/00-beastminimap-logo.png)
+![](assets/images/00-beastminimap-logo.png)
 
 BeastMiniMap gives Minecraft players a corner minimap, an interactive fullscreen or framed atlas, personal waypoints, and shared server places. Players use the server's resource pack; no client mod is required.
 
