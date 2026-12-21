@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Холболтын протоколыг уншиж чадахгүй байна"
       CannotResolveTheConnectionProtocol: "Холболтын протоколыг шийдэж чадахгүй байна"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Дэмжигдээгүй Minecraft клиент протокол {protocol}. BeastMiniMap нөөцийн багцууд нь 26.3 хувилбарын протоколоор дамжуулан Minecraft 1.21.9-ийг дэмждэг."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Дэмжигдээгүй Minecraft клиент протокол {protocol}. BeastMiniMap нөөцийн багцууд нь 26.4.1 хувилбарын протоколоор дамжуулан Minecraft 1.21.9-ийг дэмждэг."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Нөөцийн багц нь хүчингүй загварын өнгөт дүрсийн гэрээтэй байна: {path}"
     ThemeRegistry:

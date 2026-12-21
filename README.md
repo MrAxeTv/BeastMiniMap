@@ -129,7 +129,7 @@ See the [complete permissions guide](docs/permissions.md) for every action, wild
 
 English (`en-US.yml`) is the default. The plugin bundles 33 European/US-English
 language files, including Russian and Turkish. The remaining 17 files are
-available in the [matching language snapshot](https://github.com/MrAxeTv/BeastMiniMap/tree/languages-502f0eddb9c0c115/languages).
+available in the [matching language snapshot](https://github.com/MrAxeTv/BeastMiniMap/tree/languages-3cc89ed62fc9344e/languages).
 
 Selecting an optional filename downloads its matching defaults in the background
 when `Options.Language.Settings.AutoDownload: true` (the default). Set it to

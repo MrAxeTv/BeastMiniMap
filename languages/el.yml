@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Δεν είναι δυνατή η ανάγνωση του πρωτοκόλλου σύνδεσης"
       CannotResolveTheConnectionProtocol: "Δεν είναι δυνατή η επίλυση του πρωτοκόλλου σύνδεσης"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Μη υποστηριζόμενο πρωτόκολλο πελάτη Minecraft {protocol}. Τα πακέτα πόρων BeastMiniMap υποστηρίζουν τα πρωτόκολλα έκδοσης Minecraft 1.21.9 μέσω 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Μη υποστηριζόμενο πρωτόκολλο πελάτη Minecraft {protocol}. Τα πακέτα πόρων BeastMiniMap υποστηρίζουν τα πρωτόκολλα έκδοσης Minecraft 1.21.9 μέσω 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Το πακέτο πόρων έχει ένα μη έγκυρο συμβόλαιο έγχρωμης γλυφής θέματος: {path}"
     ThemeRegistry:

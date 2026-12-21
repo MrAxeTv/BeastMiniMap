@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "接続プロトコルを読み取れません"
       CannotResolveTheConnectionProtocol: "接続プロトコルを解決できません"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Minecraft クライアント プロトコル {protocol} はサポートされていません。 BeastMiniMap リソース パックは、Minecraft 1.21.9 から 26.3 リリース プロトコルをサポートします。"
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Minecraft クライアント プロトコル {protocol} はサポートされていません。 BeastMiniMap リソース パックは、Minecraft 1.21.9 から 26.4.1 リリース プロトコルをサポートします。"
     PlayerThemeArtwork:
       InvalidColorGlyphs: "リソース パックには無効なテーマ カラー グリフ コントラクトがあります: {path}"
     ThemeRegistry:

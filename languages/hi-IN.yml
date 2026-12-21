@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "कनेक्शन प्रोटोकॉल नहीं पढ़ सकता"
       CannotResolveTheConnectionProtocol: "कनेक्शन प्रोटोकॉल का समाधान नहीं किया जा सकता"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "असमर्थित Minecraft क्लाइंट प्रोटोकॉल {protocol}। BeastMiniMap संसाधन पैक 26.3 रिलीज़ प्रोटोकॉल के माध्यम से Minecraft 1.21.9 का समर्थन करते हैं।"
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "असमर्थित Minecraft क्लाइंट प्रोटोकॉल {protocol}। BeastMiniMap संसाधन पैक 26.4.1 रिलीज़ प्रोटोकॉल के माध्यम से Minecraft 1.21.9 का समर्थन करते हैं।"
     PlayerThemeArtwork:
       InvalidColorGlyphs: "संसाधन पैक में एक अमान्य थीम रंग ग्लिफ़ अनुबंध है: {path}"
     ThemeRegistry:

@@ -928,7 +928,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Get ekki lesið tengingarsamskiptareglur"
       CannotResolveTheConnectionProtocol: "Get ekki leyst tengingarsamskiptareglur"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Óstudd Minecraft biðlarasamskiptareglur {protocol}. BeastMiniMap auðlindapakkar styðja Minecraft 1.21.9 í gegnum 26.3 útgáfusamskiptareglur."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Óstudd Minecraft biðlarasamskiptareglur {protocol}. BeastMiniMap auðlindapakkar styðja Minecraft 1.21.9 í gegnum 26.4.1 útgáfusamskiptareglur."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Aðfangapakkinn er með ógildan þemalitasamning: {path}"
     ThemeRegistry:

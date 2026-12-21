@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "لا يمكن قراءة بروتوكول الاتصال"
       CannotResolveTheConnectionProtocol: "لا يمكن حل بروتوكول الاتصال"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "بروتوكول العميل Minecraft غير مدعوم {protocol}. تدعم حزم الموارد BeastMiniMap Minecraft 1.21.9 من خلال بروتوكولات الإصدار 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "بروتوكول العميل Minecraft غير مدعوم {protocol}. تدعم حزم الموارد BeastMiniMap Minecraft 1.21.9 من خلال بروتوكولات الإصدار 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "تحتوي حزمة الموارد على عقد رسومي ملون للموضوع غير صالح: {path}"
     ThemeRegistry:

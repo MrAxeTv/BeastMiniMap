@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Neįmanoma nuskaityti ryšio protokolo"
       CannotResolveTheConnectionProtocol: "Neįmanoma išspręsti ryšio protokolo"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepalaikomas Minecraft kliento protokolas {protocol}. BeastMiniMap išteklių paketai palaiko Minecraft 1.21.9 per 26.3 išleidimo protokolus."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepalaikomas Minecraft kliento protokolas {protocol}. BeastMiniMap išteklių paketai palaiko Minecraft 1.21.9 per 26.4.1 išleidimo protokolus."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Išteklių pakete yra neteisinga temos spalvų glifo sutartis: {path}"
     ThemeRegistry:

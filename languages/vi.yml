@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Không đọc được giao thức kết nối"
       CannotResolveTheConnectionProtocol: "Không xác định được giao thức kết nối"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Giao thức máy khách Minecraft {protocol} không hỗ trợ. Gói BeastMiniMap hỗ trợ giao thức phát hành Minecraft từ 1.21.9 đến 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Giao thức máy khách Minecraft {protocol} không hỗ trợ. Gói BeastMiniMap hỗ trợ giao thức phát hành Minecraft từ 1.21.9 đến 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Gói tài nguyên có hợp đồng ký tự màu giao diện không hợp lệ: {path}"
     ThemeRegistry:

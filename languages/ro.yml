@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Nu se poate citi protocolul de conectare"
       CannotResolveTheConnectionProtocol: "Nu se poate rezolva protocolul de conectare"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Protocolul client Minecraft neacceptat {protocol}. Pachetele de resurse BeastMiniMap acceptă Minecraft 1.21.9 prin protocoalele de lansare 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Protocolul client Minecraft neacceptat {protocol}. Pachetele de resurse BeastMiniMap acceptă Minecraft 1.21.9 prin protocoalele de lansare 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Pachetul de resurse are un contract de glif de culoare a temei nevalid: {path}"
     ThemeRegistry:

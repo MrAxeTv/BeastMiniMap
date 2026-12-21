@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Nie można odczytać protokołu połączenia"
       CannotResolveTheConnectionProtocol: "Nie można rozpoznać protokołu połączenia"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nieobsługiwany protokół klienta Minecraft {protocol}. Pakiety zasobów BeastMiniMap obsługują protokoły wersji od Minecraft od 1.21.9 do 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nieobsługiwany protokół klienta Minecraft {protocol}. Pakiety zasobów BeastMiniMap obsługują protokoły wersji od Minecraft od 1.21.9 do 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Pakiet zasobów ma nieprawidłowy kontrakt na glify koloru motywu: {path}"
     ThemeRegistry:

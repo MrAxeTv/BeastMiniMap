@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Nevar nolasīt savienojuma protokolu"
       CannotResolveTheConnectionProtocol: "Nevar atrisināt savienojuma protokolu"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Neatbalstīts Minecraft klienta protokols {protocol}. BeastMiniMap resursu pakotnes atbalsta Minecraft 1.21.9, izmantojot 26.3 izlaišanas protokolus."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Neatbalstīts Minecraft klienta protokols {protocol}. BeastMiniMap resursu pakotnes atbalsta Minecraft 1.21.9, izmantojot 26.4.1 izlaišanas protokolus."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Resursu pakotnei ir nederīgs motīva krāsu glifa līgums: {path}"
     ThemeRegistry:

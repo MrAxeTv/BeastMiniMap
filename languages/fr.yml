@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Impossible de lire le protocole de connexion"
       CannotResolveTheConnectionProtocol: "Impossible de résoudre le protocole de connexion"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Protocole client Minecraft {protocol} non pris en charge. Les packs de ressources BeastMiniMap prennent en charge Minecraft 1.21.9 via les protocoles de version 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Protocole client Minecraft {protocol} non pris en charge. Les packs de ressources BeastMiniMap prennent en charge Minecraft 1.21.9 via les protocoles de version 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Le pack de ressources a un contrat de glyphe de couleur de thème non valide : {path}."
     ThemeRegistry:

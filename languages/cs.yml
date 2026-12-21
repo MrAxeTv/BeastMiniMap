@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Nelze přečíst protokol připojení"
       CannotResolveTheConnectionProtocol: "Nelze vyřešit protokol připojení"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepodporovaný klientský protokol Minecraft {protocol}. Balíčky prostředků BeastMiniMap podporují protokoly vydání Minecraft 1.21.9 až 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepodporovaný klientský protokol Minecraft {protocol}. Balíčky prostředků BeastMiniMap podporují protokoly vydání Minecraft 1.21.9 až 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Zdrojový balíček má neplatnou smlouvu o barevném glyfu motivu: {path}"
     ThemeRegistry:

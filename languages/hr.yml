@@ -927,7 +927,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Nije moguće pročitati protokol veze"
       CannotResolveTheConnectionProtocol: "Nije moguće odrediti protokol veze"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepodržan protokol Minecraft klijenta {protocol}. Paketi resursa BeastMiniMap podržavaju protokole izdanja Minecraft 1.21.9 do 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nepodržan protokol Minecraft klijenta {protocol}. Paketi resursa BeastMiniMap podržavaju protokole izdanja Minecraft 1.21.9 do 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Paket resursa ima neispravan zapis znakova boja teme: {path}"
     ThemeRegistry:

@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Kan het verbindingsprotocol niet lezen"
       CannotResolveTheConnectionProtocol: "Kan het verbindingsprotocol niet omzetten"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Niet-ondersteund \"Minecraft\"-clientprotocol {protocol}. \"BeastMiniMap\"-bronpakketten ondersteunen Minecraft 1.21.9 via 26.3-releaseprotocollen."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Niet-ondersteund \"Minecraft\"-clientprotocol {protocol}. \"BeastMiniMap\"-bronpakketten ondersteunen Minecraft 1.21.9 via 26.4.1-releaseprotocollen."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Het resourcepakket heeft een ongeldig themakleurglyph-contract: {path}"
     ThemeRegistry:

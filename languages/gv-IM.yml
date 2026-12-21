@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Cha nel y protocol ceaghlagh ry-leih"
       CannotResolveTheConnectionProtocol: "Cha nel eh ry-hoi y protocol ceaghlagh"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Cha nel tastey Minecraft Protokol client {protocol}. BeastMiniMap tastey packaghyn goaill Minecraft 1.21.9 trooid 26.3 protocolyn y scarrey."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Cha nel tastey Minecraft Protokol client {protocol}. BeastMiniMap tastey packaghyn goaill Minecraft 1.21.9 trooid 26.4.1 protocolyn y scarrey."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Ta conaant glyph colour theme neu-ghlen ec y phack goaill stiagh: {path}"
     ThemeRegistry:

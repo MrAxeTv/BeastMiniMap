@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Bağlantı protokolü okunamıyor"
       CannotResolveTheConnectionProtocol: "Bağlantı protokolü çözülemiyor"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Desteklenmeyen Minecraft istemci protokolü {protocol}. BeastMiniMap kaynak paketleri Minecraft 1.21.9 ile 26.3 arasındaki yayın protokollerini destekler."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Desteklenmeyen Minecraft istemci protokolü {protocol}. BeastMiniMap kaynak paketleri Minecraft 1.21.9 ile 26.4.1 arasındaki yayın protokollerini destekler."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Kaynak paketinin tema rengi glif sözleşmesi geçersiz: {path}"
     ThemeRegistry:

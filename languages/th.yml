@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "ไม่สามารถอ่านโปรโตคอลการเชื่อมต่อได้"
       CannotResolveTheConnectionProtocol: "ไม่สามารถแก้ไขโปรโตคอลการเชื่อมต่อได้"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "โปรโตคอลไคลเอนต์ Minecraft ที่ไม่รองรับ {protocol} รีซอร์สแพ็ก BeastMiniMap รองรับ Minecraft 1.21.9 ผ่านโปรโตคอลการรีลีส 26.3"
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "โปรโตคอลไคลเอนต์ Minecraft ที่ไม่รองรับ {protocol} รีซอร์สแพ็ก BeastMiniMap รองรับ Minecraft 1.21.9 ผ่านโปรโตคอลการรีลีส 26.4.1"
     PlayerThemeArtwork:
       InvalidColorGlyphs: "ชุดทรัพยากรมีสัญญาสัญลักษณ์สีของธีมที่ไม่ถูกต้อง: {path}"
     ThemeRegistry:

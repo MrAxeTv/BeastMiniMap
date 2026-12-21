@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "සම්බන්ධතා ප්‍රොටෝකෝලය කියවිය නොහැක"
       CannotResolveTheConnectionProtocol: "සම්බන්ධතා ප්‍රොටෝකෝලය විසඳිය නොහැක"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "සහය නොදක්වන Minecraft සේවාදායක ප්‍රොටෝකෝලය {protocol}. BeastMiniMap සම්පත් ඇසුරුම් 26.3 මුදා හැරීමේ ප්‍රොටෝකෝල හරහා Minecraft 1.21.9 සඳහා සහය දක්වයි."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "සහය නොදක්වන Minecraft සේවාදායක ප්‍රොටෝකෝලය {protocol}. BeastMiniMap සම්පත් ඇසුරුම් 26.4.1 මුදා හැරීමේ ප්‍රොටෝකෝල හරහා Minecraft 1.21.9 සඳහා සහය දක්වයි."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "සම්පත් ඇසුරුමේ වලංගු නොවන තේමා වර්ණ ග්ලයිෆ් කොන්ත්‍රාත්තුවක් ඇත: {path}"
     ThemeRegistry:

@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Kan inte läsa anslutningsprotokollet"
       CannotResolveTheConnectionProtocol: "Kan inte lösa anslutningsprotokollet"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "\"Minecraft\"-klientprotokoll som inte stöds {protocol}. BeastMiniMap resurspaket stöder Minecraft 1.21.9 genom 26.3 releaseprotokoll."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "\"Minecraft\"-klientprotokoll som inte stöds {protocol}. BeastMiniMap resurspaket stöder Minecraft 1.21.9 genom 26.4.1 releaseprotokoll."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Resurspaketet har ett ogiltigt temafärg glyph-kontrakt: {path}"
     ThemeRegistry:

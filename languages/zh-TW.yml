@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "無法讀取連接協議"
       CannotResolveTheConnectionProtocol: "無法解析連接協議"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "不支持的 Minecraft 用戶端協議 {protocol}。BeastMiniMap 資源包支持 Minecraft 1.21.9 到 26.3 正式版本協議。"
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "不支持的 Minecraft 用戶端協議 {protocol}。BeastMiniMap 資源包支持 Minecraft 1.21.9 到 26.4.1 正式版本協議。"
     PlayerThemeArtwork:
       InvalidColorGlyphs: "資源包的佈景主題顏色字形契約無效：{path}"
     ThemeRegistry:

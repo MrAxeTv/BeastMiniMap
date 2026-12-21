@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Не може да се прочете протоколът за връзка"
       CannotResolveTheConnectionProtocol: "Не може да се разреши протоколът за връзка"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Неподдържан Minecraft клиентски протокол {protocol}. BeastMiniMap ресурсните пакети поддържат Minecraft 1.21.9 до 26.3 протоколи за издаване."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Неподдържан Minecraft клиентски протокол {protocol}. BeastMiniMap ресурсните пакети поддържат Minecraft 1.21.9 до 26.4.1 протоколи за издаване."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Пакетът с ресурси има невалиден договор за цветен глиф на тема: {path}"
     ThemeRegistry:

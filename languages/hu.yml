@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "A csatlakozási protokoll nem olvasható"
       CannotResolveTheConnectionProtocol: "Nem lehet feloldani a csatlakozási protokollt"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nem támogatott Minecraft {protocol} kliensprotokoll. A BeastMiniMap erőforráscsomagok támogatják a Minecraft 1.21.9 és 26.3 kiadási protokollokat."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Nem támogatott Minecraft {protocol} kliensprotokoll. A BeastMiniMap erőforráscsomagok támogatják a Minecraft 1.21.9 és 26.4.1 kiadási protokollokat."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Az erőforráscsomag érvénytelen téma színjel-szerződéssel rendelkezik: {path}"
     ThemeRegistry:

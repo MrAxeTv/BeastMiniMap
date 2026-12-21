@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Ühendusprotokolli ei saa lugeda"
       CannotResolveTheConnectionProtocol: "Ühendusprotokolli ei saa lahendada"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Toetamata Minecraft kliendiprotokoll {protocol}. BeastMiniMap ressursipaketid toetavad väljalaskeprotokolle Minecraft 1.21.9 kuni 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Toetamata Minecraft kliendiprotokoll {protocol}. BeastMiniMap ressursipaketid toetavad väljalaskeprotokolle Minecraft 1.21.9 kuni 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Ressursipaketil on kehtetu teemavärvi glüüfi leping: {path}"
     ThemeRegistry:

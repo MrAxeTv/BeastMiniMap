@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "לא ניתן לקרוא את פרוטוקול החיבור"
       CannotResolveTheConnectionProtocol: "לא ניתן לפתור את פרוטוקול החיבור"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "פרוטוקול לקוח Minecraft {protocol} לא נתמך. חבילות משאבים של BeastMiniMap תומכות בפרוטוקולי שחרור של Minecraft 1.21.9 עד 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "פרוטוקול לקוח Minecraft {protocol} לא נתמך. חבילות משאבים של BeastMiniMap תומכות בפרוטוקולי שחרור של Minecraft 1.21.9 עד 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "לחבילת המשאבים יש חוזה גליפי צבע ערכת נושא לא חוקי: {path}"
     ThemeRegistry:

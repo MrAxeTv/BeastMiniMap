@@ -928,7 +928,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Hindi mabasa ang protocol ng koneksyon"
       CannotResolveTheConnectionProtocol: "Hindi malutas ang protocol ng koneksyon"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Hindi sinusuportahang Minecraft client protocol {protocol}. Sinusuportahan ng mga resource pack ng BeastMiniMap ang Minecraft 1.21.9 sa pamamagitan ng mga protocol ng paglabas ng 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Hindi sinusuportahang Minecraft client protocol {protocol}. Sinusuportahan ng mga resource pack ng BeastMiniMap ang Minecraft 1.21.9 sa pamamagitan ng mga protocol ng paglabas ng 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Ang resource pack ay may di-wastong theme color glyph contract: {path}"
     ThemeRegistry:

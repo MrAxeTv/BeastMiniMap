@@ -929,7 +929,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Ní féidir an prótacal ceangail a léamh"
       CannotResolveTheConnectionProtocol: "Ní féidir an prótacal nasctha a réiteach"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Prótacal cliant Minecraft {protocol} nach dtacaítear leis. Tacaíonn pacáistí acmhainní BeastMiniMap Minecraft 1.21.9 trí phrótacail scaoileadh 26.3."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Prótacal cliant Minecraft {protocol} nach dtacaítear leis. Tacaíonn pacáistí acmhainní BeastMiniMap Minecraft 1.21.9 trí phrótacail scaoileadh 26.4.1."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Tá conradh glyph dath téama neamhbhailí sa phacáiste acmhainní: {path}"
     ThemeRegistry:

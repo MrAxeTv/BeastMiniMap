@@ -928,7 +928,7 @@ Pack:
     ClientPackVersion:
       CannotReadTheConnectionProtocol: "Ezin da konexio-protokoloa irakurri"
       CannotResolveTheConnectionProtocol: "Ezin da konpondu konexio-protokoloa"
-      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Ez da onartzen Minecraft bezero-protokoloa {protocol}. BeastMiniMap baliabide-paketeek Minecraft 1.21.9 26.3 kaleratze-protokoloen bidez onartzen dute."
+      UnsupportedMinecraftClientProtocolBeastMiniMapResourcePacksSupportMinecraftThroughReleaseProtocols: "Ez da onartzen Minecraft bezero-protokoloa {protocol}. BeastMiniMap baliabide-paketeek Minecraft 1.21.9 26.4.1 kaleratze-protokoloen bidez onartzen dute."
     PlayerThemeArtwork:
       InvalidColorGlyphs: "Baliabide-paketeak gaiaren koloreko glifo-kontratu baliogabea du: {path}"
     ThemeRegistry:
