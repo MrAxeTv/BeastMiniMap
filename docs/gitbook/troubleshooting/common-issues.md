@@ -17,7 +17,7 @@ Use `/beastminimap pack` for a manual pack retry. See [first install](../getting
 
 ## A missing-pack panel appears
 
-Install the exact ZIP named in the panel, leaving it intact in `Packs/`, then run `/beastminimap reload`. All five client-version packs are external downloads; none is embedded in the plugin JAR. Do not rename another version's ZIP to satisfy the filename check.
+Install the exact ZIP named in the panel, leaving it intact in `Packs/`, then run `/beastminimap reload`. Download each required pack separately from the plugin JAR. Do not rename another version's ZIP to satisfy the filename check.
 
 ## The pack downloads fail for remote players
 

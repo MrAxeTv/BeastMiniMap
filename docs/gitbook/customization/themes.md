@@ -66,6 +66,6 @@ Edit the source master PNGs while preserving their expected image paths and dime
 
 Run `/beastminimap reload` after adding or editing artwork. Players must accept the changed shared pack. Once included, selecting the custom theme needs no further pack reload.
 
-On 26.3, editable minimap HUD art is used directly. Earlier clients retain procedural minimap instruments using the selected base palette; their bitmap menus and atlas artwork still use the theme.
+Minecraft 26.3, 26.4 and 26.4.1 use the editable minimap HUD art directly. Earlier clients draw the minimap instruments with the selected base palette and use the theme artwork for menus and the atlas.
 
 The `custom` theme ID is reserved for the separate administrator-owned, version-matched artwork override policy. Use an ordinary unique ID such as `forest` for an additional selectable theme.

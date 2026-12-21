@@ -37,7 +37,7 @@ This guide is written for server owners and players. Start with installation, th
 
 ## Supported setup
 
-Use Paper or Spigot **1.21.9 through 26.3**, with [BeastLib 1.7.3 or newer](https://modrinth.com/plugin/beastlib). The plugin uses Java 21 bytecode; Minecraft 26.x servers require Java 25 or newer. Install the complete pack matching each client version your server accepts.
+Use Paper or Spigot **1.21.9 through 26.4.1**, with [BeastLib 1.7.3 or newer](https://modrinth.com/plugin/beastlib). The plugin uses Java 21 bytecode; Minecraft 26.x servers require Java 25 or newer. Install the complete pack matching each client version your server accepts.
 
 The plugin JAR contains no resource-pack ZIPs or artwork images. Download complete packs from the [official public releases](https://github.com/MrAxeTv/BeastMiniMap/releases). Each complete client-version pack includes all seven built-in themes.
 

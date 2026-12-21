@@ -42,14 +42,15 @@ If a single fixed `PublicUrl` cannot select the right file for each version, con
 | 26.1 family | `Pack.PublicUrl261` |
 | 26.2 | `Pack.PublicUrl262` |
 | 26.3 | `Pack.PublicUrl263` |
+| 26.4 / 26.4.1 | `Pack.PublicUrl264` |
 
-For example, one version could use:
+For example, 26.4 and 26.4.1 share one override.
 
 ```yaml
 Pack:
   Host:
     Enabled: false
-  PublicUrl263: 'https://packs.example.com/minimap/26.3/{sha1}.zip'
+  PublicUrl264: 'https://packs.example.com/minimap/26.4/{sha1}.zip'
 ```
 
 Upload the file for every URL you advertise, including prepared theme variants used by your setup. After asset changes, publish the new prepared files before expecting clients to download them.

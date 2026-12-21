@@ -11,6 +11,9 @@ BeastMiniMap needs a complete pack matching the player's Minecraft client. Downl
 | 26.1, 26.1.1 or 26.1.2 | `BeastMiniMap-26.1.zip` |
 | 26.2 | `BeastMiniMap-26.2.zip` |
 | 26.3 | `BeastMiniMap-26.3.zip` |
+| 26.4 or 26.4.1 | `BeastMiniMap-26.4.zip` |
+
+Use the release ZIP for 26.4 and 26.4.1 even if you previously downloaded the 26.4 preview. Keep the filename `BeastMiniMap-26.4.zip` for both versions.
 
 Install only the versions you need. A server accepting several client versions may need several ZIPs. When ViaVersion is installed, pack selection uses the original client protocol; changing the server version does not make one client's pack suitable for every other client.
 
@@ -19,7 +22,7 @@ Install only the versions you need. A server accepting several client versions m
 ```text
 plugins/BeastMiniMap/Packs/
   BeastMiniMap-1.21.9.zip
-  BeastMiniMap-26.3.zip
+  BeastMiniMap-26.4.zip
 ```
 
 Keep each original filename and leave the archive intact. Do not extract it, rename another version's ZIP to match a missing filename, or install its nested preparation artwork separately.

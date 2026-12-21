@@ -19,19 +19,20 @@ Start with [First Install](docs/gitbook/getting-started/first-install.md), or op
 
 ## Requirements
 
-Paper or Spigot **1.21.9 through 26.3**, plus [BeastLib **1.7.3 or newer**](https://modrinth.com/plugin/beastlib). Use Java 21 or newer for supported 1.21.x servers; Minecraft 26.x servers require Java 25 or newer. Players must accept the matching server resource pack.
+Paper or Spigot **1.21.9 through 26.4.1**, plus [BeastLib **1.7.3 or newer**](https://modrinth.com/plugin/beastlib). Use Java 21 or newer for supported 1.21.x servers; Minecraft 26.x servers require Java 25 or newer. Players must accept the matching server resource pack.
 
 ## Complete packs
 
-Download the complete packs from [resource-pack releases](https://github.com/MrAxeTv/BeastMiniMap/releases/tag/packs-1.0-r3). Choose a pack for each client version your server accepts. Download checksums are available in [SHA256SUMS.txt](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/SHA256SUMS.txt).
+Download the [complete packs for BeastMiniMap 1.0.5](https://github.com/MrAxeTv/BeastMiniMap/releases/tag/packs-1.0.5). For Minecraft 26.4 and 26.4.1, install `BeastMiniMap-26.4.zip` once for both versions. Download checksums are available in [SHA256SUMS.txt](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/SHA256SUMS.txt).
 
 | Minecraft client | Download | Use |
 | --- | --- | --- |
-| 1.21.9 and 1.21.10 | [BeastMiniMap-1.21.9.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-1.21.9.zip) | Install for these clients |
-| 1.21.11 | [BeastMiniMap-1.21.11.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-1.21.11.zip) | Install for these clients |
-| 26.1, 26.1.1 and 26.1.2 | [BeastMiniMap-26.1.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.1.zip) | Install for these clients |
-| 26.2 | [BeastMiniMap-26.2.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.2.zip) | Install for these clients |
-| 26.3 | [BeastMiniMap-26.3.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.3.zip) | Install for these clients |
+| 1.21.9 and 1.21.10 | [BeastMiniMap-1.21.9.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-1.21.9.zip) | Install for these clients |
+| 1.21.11 | [BeastMiniMap-1.21.11.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-1.21.11.zip) | Install for these clients |
+| 26.1, 26.1.1 and 26.1.2 | [BeastMiniMap-26.1.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.1.zip) | Install for these clients |
+| 26.2 | [BeastMiniMap-26.2.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.2.zip) | Install for these clients |
+| 26.3 | [BeastMiniMap-26.3.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.3.zip) | Install for these clients |
+| 26.4 and 26.4.1 | [BeastMiniMap-26.4.zip](https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.4.zip) | Install for these clients |
 
 Each complete ZIP includes all seven built-in themes. Put it unchanged in `plugins/BeastMiniMap/Packs/`. Resource packs are downloaded separately from the plugin JAR; the plugin does not fetch these ZIPs automatically.
 

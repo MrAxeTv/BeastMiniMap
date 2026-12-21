@@ -1,20 +1,20 @@
 {
   "schemaVersion": 1,
-  "release": "packs-1.0-r3",
-  "pluginVersion": "1.0",
-  "compatiblePluginJarSha256": "453F867E5B0CF69BD26EA4D2E9349094C4DD2CA55D2163B3C0EF33717A344533",
-  "description": "Complete resource packs and optional disabled editable-theme examples for BeastMiniMap 1.0.",
-  "distribution": "Install one complete BeastMiniMap-<version>.zip unchanged under plugins/BeastMiniMap/Packs/ for each required client version. All seven built-in themes are included. No separate artwork file or automatic download is required. The plugin JAR contains no ZIPs or artwork images.",
-  "basePackContents": "Each version ZIP includes its client assets and all server preparation artwork. The server-only preparation payload is removed before client delivery. Runtime textures, shaders, fonts and metadata remain unchanged.",
-  "pluginJarBytes": 1762192,
+  "release": "packs-1.0.5",
+  "pluginVersion": "1.0.5",
+  "compatiblePluginJarSha256": "EB9FBDC77AF06EB6D13F6F957FC866F6C92DDEF964DECF86363B3F86B4EC6A58",
+  "description": "Complete resource packs for BeastMiniMap 1.0.5, with links to the original optional editable themes. Minecraft 26.4 and 26.4.1 use the same ZIP.",
+  "distribution": "Install each required ZIP unchanged under plugins/BeastMiniMap/Packs/. All seven built-in themes are included. No separate artwork download is needed. The plugin JAR contains no pack ZIPs or artwork images.",
+  "basePackContents": "Each ZIP contains the client assets and the artwork the server uses to prepare the themes. Only the prepared pack is offered to players.",
+  "pluginJarBytes": 2724466,
   "containsEmbeddedPackArtwork": false,
   "assets": [
     {
       "type": "complete-pack",
       "filename": "BeastMiniMap-1.21.11.zip",
-      "bytes": 11553247,
-      "sha256": "1CCE1565530CACBCC6D1844BF7541B06CD26BA997D258A86D048E1788180AD3D",
-      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-1.21.11.zip",
+      "bytes": 11565296,
+      "sha256": "96B7CA678A7354DE89E8B313CE771C45B33FB97F51EF667AF233AB39F2B93C9D",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-1.21.11.zip",
       "clientVersions": [
         "1.21.11"
       ],
@@ -40,9 +40,9 @@
     {
       "type": "complete-pack",
       "filename": "BeastMiniMap-1.21.9.zip",
-      "bytes": 11553359,
-      "sha256": "FF9562FADCB3B6B6DFFAC54547179EF29095040A1F3C79DCC58AAAE4F6CD365C",
-      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-1.21.9.zip",
+      "bytes": 11565418,
+      "sha256": "2032DB5322DD38A4730E7F3CC8A7E3C20762A32C4ADE9E9737DFEFF753795F2C",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-1.21.9.zip",
       "clientVersions": [
         "1.21.9",
         "1.21.10"
@@ -69,9 +69,9 @@
     {
       "type": "complete-pack",
       "filename": "BeastMiniMap-26.1.zip",
-      "bytes": 11553247,
-      "sha256": "2DAF9D7BE058B113B6ABB073F851AD6A14632011CF78FCD8770A33BBBA27DF47",
-      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.1.zip",
+      "bytes": 11565291,
+      "sha256": "1B2B9A044A0CF7D2CD7AD08E9555DB3F20E4A336D8FC0910B1FAA39330248DFD",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.1.zip",
       "clientVersions": [
         "26.1",
         "26.1.1",
@@ -99,9 +99,9 @@
     {
       "type": "complete-pack",
       "filename": "BeastMiniMap-26.2.zip",
-      "bytes": 11545098,
-      "sha256": "D04CB9E50DA7A44E9205791FDA319FB3C8CB7774A6609604A1792124F5F86D73",
-      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.2.zip",
+      "bytes": 11556476,
+      "sha256": "4C95FB71988B0C89FAC6966A890FE4FDDEE4FAA49C8C0A457E6A6B618AC34C3C",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.2.zip",
       "clientVersions": [
         "26.2"
       ],
@@ -127,9 +127,9 @@
     {
       "type": "complete-pack",
       "filename": "BeastMiniMap-26.3.zip",
-      "bytes": 12524593,
-      "sha256": "74F98F85AB4B2A431276BAC2E0F3356CD16869843CE02FE5EA36C6C9A97B8702",
-      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0-r3/BeastMiniMap-26.3.zip",
+      "bytes": 12538500,
+      "sha256": "29C63EE68CB9AF1FD3FC50D8AB1081586C84C47005FC6216C8271708B640BD29",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.3.zip",
       "clientVersions": [
         "26.3"
       ],
@@ -157,6 +157,45 @@
         "oceanic"
       ],
       "includesAllBuiltInArtwork": true
+    },
+    {
+      "type": "complete-pack",
+      "filename": "BeastMiniMap-26.4.zip",
+      "bytes": 12538305,
+      "sha256": "96E5A759F6EDE8DEAFDA2D2A0F91F02ADDB0CC540AB66FDD4BFAAD5436AE7564",
+      "downloadUrl": "https://github.com/MrAxeTv/BeastMiniMap/releases/download/packs-1.0.5/BeastMiniMap-26.4.zip",
+      "clientVersions": [
+        "26.4",
+        "26.4.1"
+      ],
+      "protocol": 778,
+      "packMetadata": {
+        "min_format": [
+          104,
+          0
+        ],
+        "max_format": [
+          104,
+          0
+        ],
+        "description": "BeastMiniMap | brass cartographer HUD | Minecraft 26.4 and 26.4.1"
+      },
+      "installation": "server-input",
+      "installFolder": "Packs",
+      "themes": [
+        "cartographer",
+        "futuristic",
+        "vanilla",
+        "medieval",
+        "minimal_dark",
+        "cartoony",
+        "oceanic"
+      ],
+      "includesAllBuiltInArtwork": true,
+      "protocols": [
+        778,
+        779
+      ]
     },
     {
       "type": "editable-theme",

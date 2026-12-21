@@ -6,7 +6,7 @@ BeastMiniMap gives players a corner minimap and an interactive fullscreen or fra
 
 | Component | Requirement |
 | --- | --- |
-| Server | Paper or Spigot, Minecraft 1.21.9 through 26.3 |
+| Server | Paper or Spigot, Minecraft 1.21.9 through 26.4.1 |
 | Dependency | [BeastLib 1.7.3 or newer](https://modrinth.com/plugin/beastlib) |
 | Java | Java 21 or newer for supported 1.21.x servers; 26.x servers require Java 25 or newer |
 | Client assets | A matching complete BeastMiniMap resource-pack ZIP for each supported client version |
@@ -21,7 +21,7 @@ The same plugin JAR uses Java 21 bytecode. The Minecraft server itself still det
 4. Put the original ZIP in `Packs/`. Keep its filename and leave it zipped. Each complete ZIP already contains all seven built-in themes.
 5. Start or restart the server normally. Review startup messages for missing packs or dependency errors.
 
-For a server accepting only 26.3 clients, the relevant files look like this:
+A server accepting both 26.4 and 26.4.1 clients needs just one pack for those versions.
 
 ```text
 plugins/
@@ -29,12 +29,12 @@ plugins/
   BeastMiniMap.jar
   BeastMiniMap/
     Packs/
-      BeastMiniMap-26.3.zip
+      BeastMiniMap-26.4.zip
 ```
 
 The plugin JAR contains no pack ZIPs or artwork images. Installing the JAR alone does not install the resource pack, and the plugin does not download pack assets automatically.
 
-See [pack installation](../resource-packs/installation.md) for all five client-version filenames.
+See [pack installation](../resource-packs/installation.md) for the complete list of filenames.
 
 ## Make the pack reachable
 
